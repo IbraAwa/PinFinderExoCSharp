@@ -1,0 +1,14 @@
+# .NET
+bin/
+obj/
+
+# Éditeurs / IDE
+.vs/
+.vscode/
+.idea/
+*.user
+
+# Système
+.DS_Store
+Thumbs.db
+desktop.ini
